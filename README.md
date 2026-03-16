@@ -1,16 +1,38 @@
-## Hi there 👋
+# Hi there 👋, I'm Ammar
 
-<!--
-**ammarrusesthis00/ammarrusesthis00** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Frontend developer | 17 y/o | Code 24/7
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## About Me
+I build clean, fast and responsive websites.  
+
+- 🔹 Focus: Frontend development  
+- 🔹 Tools: HTML, CSS, JavaScript, React, Tailwind  
+- 🔹 Fun fact: I probably spend more time debugging than sleeping  
+
+---
+
+## Projects
+A few projects I’ve been working on (work in progress):  
+
+- **FleetLine** – Vehicle rental & logistics web app  
+  [View live](https://fleetline-tow.vercel.app)  
+
+- **Nova Dental** – Dentist website  
+  [View live](https://novadental.vercel.app)  
+
+- **Ginza Tokyo** – Ramen restaurant website  
+  [View live](https://ginzatokyo.vercel.app)
+  
+---
+
+## Let's Connect
+I’m always open to chat about tech, projects, or random stuff:  
+
+- Discord: ammarrusesthis_  
+- Email: ammarrusesthis00@gmail.com
+
+---
+
+*“Code is like humor. When you have to explain it, it’s bad.”* 😎
