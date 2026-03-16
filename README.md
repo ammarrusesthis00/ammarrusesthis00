@@ -7,9 +7,9 @@ Frontend developer | 17 y/o | Code 24/7
 ## About Me
 I build clean, fast and responsive websites.  
 
-- 🔹 Focus: Frontend development  
-- 🔹 Tools: HTML, CSS, JavaScript, React, Tailwind  
-- 🔹 Fun fact: I probably spend more time debugging than sleeping  
+🔹 Focus: Frontend development  
+🔹 Tools: HTML, CSS, JavaScript, React, Tailwind  
+🔹 Fun fact: I probably spend more time debugging than sleeping  
 
 ---
 
