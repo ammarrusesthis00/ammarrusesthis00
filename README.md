@@ -14,9 +14,12 @@ I build clean, fast and responsive websites.
 ---
 
 ## Projects
-A few projects I’ve been working on (work in progress):  
+A few projects I’ve been working on:  
 
-- **FleetLine** – Vehicle rental & logistics web app  
+- **Chicago Plumbing** – Plumbing website  
+  [View live](https://ginzatokyo.vercel.app)
+  
+- **FleetLine** – Vehicle rental & logistics web app  (WORK IN PROGRESS)
   [View live](https://fleetline-two.vercel.app)  
 
 - **Nova Dental** – Dentist website  
@@ -24,13 +27,12 @@ A few projects I’ve been working on (work in progress):
 
 - **Ginza Tokyo** – Ramen restaurant website  
   [View live](https://ginzatokyo.vercel.app)
-  
+
 ---
 
 ## Let's Connect
 I’m always open to chat about tech, projects, or random stuff:  
-
-- Discord: ammarrusesthis_  
+- Whatsapp: +923117352471
 - Email: ammarrusesthis00@gmail.com
 
 ---
